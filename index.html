@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Metadata API Comparison</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>Music Metadata API Comparison</h1>
+    <div class="small">
+        Compare metadata from MusicBrainz and iTunes.
+        <a href="index.html"> Home</a>
+        Advanced Search: <a href="artist_timeline.html"> Artist Release Timeline</a> , <a href="length_comparison.html">
+            Song Length Comparison</a>, <a href="api_client.html"> API Client</a>
+    </div>
+
+    <div class="controls">
+
+        <select id="searchType">
+            <option value="artist">Artist Search</option>
+            <option value="track">Track Search</option>
+            <option value="trackAndYear" style="color: blue;">Track And Year Search</option>
+            <option value="yearOnly" style="color: blue;">Tracks For Given Year Search</option>
+        </select>
+
+        <input id="searchText" value="" placeholder="Enter artist or track name">
+        <select id="searchYear">
+            <option value="">Select Year</option>
+        </select>
+        <div class="limitContainer">
+            <label for="limit">Limit:</label>
+            <input id="limit" type="number" min="1" max="100" value="25">
+        </div>
+
+        <button id="searchBtn">Search</button>
+
+    </div>
+    <div class="legend">
+        <span style="color:blue">blue</span> = MusicBrainz only
+
+    </div>
+
+
+
+    <!-- MUSICBRAINZ -->
+    <div class="api-section">
+        <h2 id="musicBrainz-title">MusicBrainz</h2>
+
+        <table id="musicbrainzTable">
+            <thead></thead>
+            <tbody>
+                <tr>
+                    <td class="loading">Waiting for search...</td>
+                </tr>
+            </tbody>
+        </table>
+        <span id="musicBrainzDatabaseRows"></span>
+    </div>
+
+    <!-- ITUNES -->
+    <div class="api-section">
+        <h2 id="itunes-title">iTunes Search API</h2>
+
+        <table id="itunesTable">
+            <thead></thead>
+            <tbody>
+                <tr>
+                    <td class="loading">Waiting for search...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Metadata API Comparison</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/artist_timeline.js"></script>
+</head>
+
+<body>
+
+    <h1>Music Metadata API Comparison</h1>
+    <div class="small">
+        Compare metadata from MusicBrainz and iTunes.
+        <a href="index.html"> Home</a>
+        Advanced Search: <a href="artist_timeline.html"> Artist Release Timeline</a> , <a href="length_comparison.html"> Song Length Comparison</a>
+    </div>
+
+    <input id="artistName" placeholder="Artist name">
+
+    <button id="btnSearch">
+        Search
+    </button>
+
+    <div>
+        <h2>Release Timeline</h2>
+        <small> Includes Album-Version, Single-Version, Radio Edit, Remix, Live-Version, Karaoke-Version, Instrumental,
+            Bonus Track, Compilation-Einträge</small>
+    </div>
+
+    <br><br>
+
+    <div id="status"></div>
+
+    <table id="resultTable">
+
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>New Songs</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+    <canvas id="timelineChart" width="900" height="400"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+
+</html>

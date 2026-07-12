@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Metadata API Comparison</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/api_client.js"></script>
+</head>
+
+<body>
+
+    <h1>Music Metadata API Comparison</h1>
+    <div class="small">
+        Compare metadata from MusicBrainz and iTunes.
+        <a href="index.html"> Home</a>
+        Advanced Search: <a href="artist_timeline.html"> Artist Release Timeline</a> , <a href="length_comparison.html">
+            Song Length Comparison</a>
+    </div>
+
+    <div>
+        <small>https://musicbrainz.org/ws/2/artist?query=</small>
+        </br>
+        <small>https://musicbrainz.org/ws/2/recordings?query=</small>
+        </br>
+        <small> https://musicbrainz.org/ws/2/recording?query=Phantom AND firstreleasedate:2026&fmt=json&limit=25</small>
+        </br> <a href="https://musicbrainz.org/doc/MusicBrainz_API">API Documentation</a>
+    </div>
+    </div>
+    <input id="searchUrl" value="" placeholder="Enter URL">
+
+    <button id="searchBtn">
+        Search
+    </button>
+
+
+    <div>
+        <h2>Simple API Client </h2>
+    </div>
+
+    <pre id="jsonRenderer"></pre>
+
+</body>
+
+</html>
